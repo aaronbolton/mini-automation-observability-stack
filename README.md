@@ -1,0 +1,2 @@
+# mini-automation-observability-stack
+
