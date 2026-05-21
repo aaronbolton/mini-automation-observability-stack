@@ -1,0 +1,17 @@
+# Docker bind mount volumes
+data/n8n_data
+data/grafana_data
+data/pgadmin_data
+data/postgres_data
+data/certs/*.key
+data/certs/*.crt
+
+# Secrets (real env file with actual credentials)
+.env
+
+# Environment template is safe to commit
+# example.env
+
+# OS / editor
+.DS_Store
+.vscode/
